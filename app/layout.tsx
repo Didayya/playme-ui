@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import "../styles/global.css";
 
 export const metadata: Metadata = {
-  title: "PlayMe — Think fast. Play together. Win the room.",
+  title: "Your favourite quiz and trivia tournament.",
   description: "Family-friendly live quiz tournaments.",
 };
 

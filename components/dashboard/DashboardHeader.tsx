@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 import { useAuth } from "@/context/AuthContext";
+import { siteConfig } from "@/config/site";
 
 export function DashboardHeader() {
   const { user } = useAuth();
@@ -20,9 +22,15 @@ export function DashboardHeader() {
         {/* Mobile logo */}
         <Link
           href="/play"
-          className="text-2xl font-black tracking-[-0.08em] lg:hidden"
+          className="lg:hidden"
         >
-          play<span className="text-play-red">me</span>
+          <Image
+            src={siteConfig.logo}
+            alt="PlayMe"
+            width={100}
+            height={51}
+            className="h-auto w-20"
+          />
         </Link>
 
         {/* Search */}
