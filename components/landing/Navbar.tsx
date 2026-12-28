@@ -7,13 +7,19 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-black/10 bg-play-paper/90 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
-        <Link href="/" className="relative h-12 w-28">
+        <Link href="/" className="relative isolate block h-12 w-28">
           <Image
             src={siteConfig.logo}
             alt="PlayMe"
             fill
-            className="object-contain object-left"
             priority
+            unoptimized
+            className="object-contain object-left"
+            style={{
+              opacity: 1,
+              filter: "none",
+              mixBlendMode: "normal",
+            }}
           />
         </Link>
         <nav className="hidden items-center gap-8 md:flex">

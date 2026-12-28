@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 import { usePathname, useRouter } from "next/navigation";
 import { navigation, secondaryNavigation } from "@/constants/navigation";
 import { handleLogout } from "@/api/auth";
+import { siteConfig } from "@/config/site";
 
 export function DashboardSidebar() {
   const pathname = usePathname();
@@ -24,10 +26,13 @@ export function DashboardSidebar() {
         {/* Logo */}
         <div className="flex h-20 items-center border-b border-white/10 px-6">
           <Link href="/" className="group flex items-center">
-            <span className="text-3xl font-black tracking-[-0.08em]">
-              play
-              <span className="text-play-cyan">me</span>
-            </span>
+            <Image
+              src={siteConfig.logo}
+              alt="PlayMe"
+              width={120}
+              height={61}
+              className="h-auto w-28"
+            />
           </Link>
         </div>
 

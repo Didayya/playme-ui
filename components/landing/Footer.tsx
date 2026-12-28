@@ -12,7 +12,6 @@ export function Footer() {
             alt="PlayMe"
             width={120}
             style={{ height: "auto" }}
-            className="brightness-0 invert"
             height={12}
           />
           <p className="mt-3 text-sm text-white/50">

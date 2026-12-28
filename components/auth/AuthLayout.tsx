@@ -31,7 +31,6 @@ export function AuthLayout({
             width={150}
             height={70}
             style={{ height: "auto" }}
-            className="brightness-0 invert"
             priority
           />
         </Link>
@@ -57,6 +56,16 @@ export function AuthLayout({
       {/* Form Content Side */}
       <section className="flex items-center justify-center px-5 py-10">
         <div className="w-full max-w-md">
+          <Link href="/" className="mb-8 inline-block lg:hidden">
+            <Image
+              src={siteConfig.logo}
+              alt="PlayMe"
+              width={140}
+              height={71}
+              style={{ height: "auto" }}
+              priority
+            />
+          </Link>
           <Link
             href="/"
             className="mb-10 inline-flex text-sm font-bold lg:hidden"

@@ -14,11 +14,11 @@ export function Hero() {
             THE FAMILY QUIZ TOURNAMENT
           </span>
           <h1 className="mt-7 max-w-4xl text-[clamp(3.8rem,8vw,7.7rem)] font-black leading-[.82] tracking-[-.07em]">
-            Think fast.
+            Your favourite
             <br />
-            <span className="text-play-red">Play together.</span>
+            <span className="text-play-red">quiz and</span>
             <br />
-            Win the room.
+            trivia tournamnet
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-black/65">
             PlayMe brings friends and families together for live online quiz
@@ -51,7 +51,7 @@ export function Hero() {
               src={siteConfig.logo}
               alt="PlayMe"
               fill
-              className="object-contain p-12 opacity-15"
+              className="object-contain p-12"
             />
             <div className="absolute inset-6 rounded-3xl border-2 border-black bg-white p-6">
               <div className="flex justify-between text-xs font-black">
