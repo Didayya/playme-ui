@@ -11,7 +11,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 lg:grid-cols-[1.02fr_.98fr] lg:px-8 lg:py-24">
         <div className="relative z-10">
           <span className="inline-flex rounded-full border-2 border-black bg-play-green px-4 py-1.5 text-xs font-black tracking-[.18em]">
-            THE FAMILY QUIZ TOURNAMENT
+            PLAY. WIN. REPEAT
           </span>
           <h1 className="mt-7 max-w-4xl text-[clamp(3.8rem,8vw,7.7rem)] font-black leading-[.82] tracking-[-.07em]">
             Your favourite
